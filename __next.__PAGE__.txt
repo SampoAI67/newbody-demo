@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+3:I[32790,["/newbody-demo/_next/static/chunks/10m28xvioc_y9.js","/newbody-demo/_next/static/chunks/0ezen2-en20mh.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":["$L2",null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"V1O_0Cy6EqRuzwMFXAun1"}
+5:null
+2:E{"digest":"NEXT_REDIRECT;replace;/it;307;"}
